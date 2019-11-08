@@ -3,10 +3,15 @@
 > **mjmorteuiz@uoc.edu**
 
 Los ficheros son:
-* Fichero del programa en python 👍 muusica-ivox.py 
+* Fichero del programa en python 👍 muusica-ivox.py       
+![](https://github.com/mjmorteruiz/uoc-tipologia-pract1-sracping/blob/master/ivoox.JPG)
+
+
 * Fichero del programa en word practica1.doc
-* Fichero del programa en PDF practica1.pdf
-* Fichero del programa en CSV salida_muusica_tipo_a.csv)
+
+
+* Fichero de Entrega del para evaluar en PDF practica1.pdf
+* Fichero del programa en CSV salida en CSV salida_muusica_tipo_a.csv)
 * (datos que se piden del web scraping de un tipo de musica en concreto, es Alternativa e indie)
 * Fichero del programa en CSV salida_muusica_tipo_b.csv)
 * (datos que se piden del web scraping de un tipo de musica en concreto es Blues y Jazz)
