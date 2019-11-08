@@ -2,8 +2,9 @@
 > **María José Morte Ruiz**
 > **mjmorteuiz@uoc.edu**
       
-## ![](https://github.com/mjmorteruiz/uoc-tipologia-pract1-sracping/blob/master/ivoox.JPG)  
-## https://www.ivoox.com
+ 
+## Extraer datos de: https://www.ivoox.com 
+##                     ![](https://github.com/mjmorteruiz/uoc-tipologia-pract1-sracping/blob/master/ivoox.JPG)
 
 
 Los ficheros son:
