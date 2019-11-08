@@ -1,15 +1,14 @@
 # El grupo esta compuesto por:
 > **María José Morte Ruiz**
 > **mjmorteuiz@uoc.edu**
+      
+## ![](https://github.com/mjmorteruiz/uoc-tipologia-pract1-sracping/blob/master/ivoox.JPG)  
+## https://www.ivoox.com
+
 
 Los ficheros son:
-* Fichero del programa en python 👍 muusica-ivox.py       
-![](https://github.com/mjmorteruiz/uoc-tipologia-pract1-sracping/blob/master/ivoox.JPG)
-
-
+* Fichero del programa en python 👍 muusica-ivox.py  
 * Fichero del programa en word practica1.doc
-
-
 * Fichero de Entrega del para evaluar en PDF practica1.pdf
 * Fichero del programa en CSV salida en CSV salida_muusica_tipo_a.csv)
 * (datos que se piden del web scraping de un tipo de musica en concreto, es Alternativa e indie)
@@ -24,3 +23,4 @@ Consiste en:
 * Actuar con los principios éticos y legales relacionados con la manipulación de datos en función del ámbito de aplicación.
 * Desarrollar la capacidad de búsqueda, gestión y uso de la información y de los recursos.
 
+![](https://github.com/mjmorteruiz/uoc-tipologia-pract1-sracping/blob/master/webscarping%201.png)
